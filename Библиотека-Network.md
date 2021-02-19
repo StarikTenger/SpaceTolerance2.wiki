@@ -9,7 +9,7 @@
 > > * `void set_server(string serverIP_)` установить новый IP адрес сервера (_default: "localhost"_)  
 > > * `void set_port(int port_)` установить новый порт, на который отправляются сообщения (_default: 8001_)  
 > > * `void set_id(int id_)` установить новый id игрока (_default: 1_)
-> > * `void set_name(string name_)` установить новое имя игрока (_default: "UnknownPlayer"_)
+> > * `void set_name(string name_)` установить новое имя игрока (_default: "UnknownPlayer"_)  
 > ## Get методы
 > > * `string get_server()` получить IP адрес сервера  
 > > * `int get_port()` получить порт, на который отправляются сообщения  
@@ -17,4 +17,18 @@
 > > * `string get_name()` получить имя игрока 
 > ## Send & Receive
 > > * `void send(string data)` послать сообщение на сервер в формате "PlayerId LocalTime PlayerName #data"
-> > * `string receive()` получить последнее сообщение с сервера
+> > * `string receive()` получить последнее сообщение с сервера  
+# Class Server_Network
+> ## Инициализация
+> > Объект обладает одним свойством:
+> >  `int port_` порт, на который отправляются сообщения (_default: 8001_)  
+> ## Get методы
+> > * `deque<string> get_messages()` получить все принятые сообщения  
+> > * `string get_last_message()` получить последнее принятое сообщение  
+> > * `set <IpAddress> get_addresses` получить все IP адреса игроков
+> ## Delete методы
+> > * `void del_last_message()` удалить последнее сообщение
+> > * `void clear_messages()` очистить деку принятых сообщений
+> ## Send & Receive
+> > * `void send(string data)` послать всем пользователям сообщение data
+> > * `string receive()` принять новое сообщение в дек
