@@ -18,7 +18,7 @@
 > ## Send & Receive
 > > * `void send(string data)` послать сообщение на сервер в формате "PlayerId LocalTime PlayerName #data"
 > > * `void receive()` прочитать сообщения с сервера
-> > * `**string** get_message()` получить последнее прочитанное сообщение
+> > * `string get_message()` получить последнее прочитанное сообщение
 # Class Server_Network
 > ## Инициализация
 > > Объект обладает одним свойством:
