@@ -26,10 +26,10 @@
 > ## Get методы
 > > * `deque<string> get_messages()` получить все принятые сообщения  
 > > * `string get_last_message()` получить последнее принятое сообщение  
-> > * `set <IpAddress> get_addresses` получить все IP адреса игроков
 > ## Delete методы
 > > * `void del_last_message()` удалить последнее сообщение
 > > * `void clear_messages()` очистить деку принятых сообщений
+> > * `void del_address` удалить адрес из списка для рассылки
 > ## Send & Receive
 > > * `void send(string data)` послать всем пользователям сообщение data
-> > * `string receive()` принять новое сообщение в дек
+> > * `string receive()` принять новое сообщение, модифицировать его представлением IP адреса в string и добавить его в дек
