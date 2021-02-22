@@ -27,7 +27,7 @@ void step(float dt);
 Содержит поля:
 * `id` Id игрока (_Методы:_ `int get_id()`, `void set_id(int id_)`)
 * `color` цвет никнейма игрока (_Методы:_ `sf::Color get_color()`, `void set_color(sf::Color color_)`)
-* `name` имя игрока (_Методы:_ `std::string get_name()`, `void set_id(std::string name_)`)
+* `name` имя игрока (_Методы:_ `std::string get_name()`, `void set_name(std::string name_)`)
 
 ## Ship
 Класс корабля, объединяет все его параметры
