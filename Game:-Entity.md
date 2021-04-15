@@ -5,3 +5,4 @@
 * `Entity* create_entity()`
 * `void delete_entity*()`
 * `void process_entity*()` - если в Entity есть ф-ция step
+* `clear()` - Добавить туда удаление Entity
